@@ -1,6 +1,6 @@
 # Animation & Interaction Enhancements
 
-This document outlines all the animations, transitions, and interactive effects added to make the Prestige Realty website more engaging and premium.
+This document outlines all the animations, transitions, and interactive effects added to make the Micheal Fuchs Realtor website more engaging and premium.
 
 ## 🎬 Core Animations
 
